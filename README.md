@@ -25,3 +25,16 @@ The repository includes a GitHub Pages custom domain configuration (`CNAME`). Ke
 ## Status
 
 Interactive flows are illustrative simulations, not financial guarantees. Protocol implementation, security review and network deployment are separate milestones.
+
+## Developer repositories
+
+- [zevectra-core](https://github.com/tryzevectradevs/zevectra-core)
+- [zevectra-api](https://github.com/tryzevectradevs/zevectra-api)
+- [zevectra-sdk](https://github.com/tryzevectradevs/zevectra-sdk)
+- [zevectra-mcp](https://github.com/tryzevectradevs/zevectra-mcp)
+- [zevectra-contracts](https://github.com/tryzevectradevs/zevectra-contracts)
+- [zevectra-indexer](https://github.com/tryzevectradevs/zevectra-indexer)
+- [zevectra-examples](https://github.com/tryzevectradevs/zevectra-examples)
+- [zevectra-docs](https://github.com/tryzevectradevs/zevectra-docs)
+
+The developer preview is simulation-first. EVM contracts are unaudited prototypes; no live protocol deployment is implied.
